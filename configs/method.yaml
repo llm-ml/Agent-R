@@ -1,0 +1,9 @@
+# Shared method settings. Use the same file for every stage of a run.
+slate_size: 50
+planner_down: 0.5
+planner_up: 2.0
+coherence_k: 10
+agreement_threshold: 3
+profile_top_categories: 8
+profile_top_brands: 5
+memory_model_tag: qwen2p5_7b_instruct

@@ -1,0 +1,16 @@
+dataset:
+  dataset_name: Industrial
+  data_dir: data
+
+# LLM used by the Memory Agent (scripts/build_llm_user_memory.py).
+llm:
+  backend: vllm
+  model_name: Qwen/Qwen2.5-7B-Instruct
+  max_new_tokens: 256
+  temperature: 0.0
+  tensor_parallel_size: 1
+  gpu_memory_utilization: 0.9
+  max_model_len: 8192
+
+runtime:
+  seed: 42

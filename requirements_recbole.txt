@@ -1,0 +1,8 @@
+# RecBole / CPU environment: RecBole routes and all CPU stages (executor, data building, evaluation)
+# python 3.10
+recbole==1.2.1
+torch
+scikit-learn
+numpy==1.26.4
+pandas
+pyyaml
